@@ -1,17 +1,35 @@
-# ecommerce_mobile_app
+# Modern Store Mobile
 
-A new Flutter project.
+Merhaba! Bu proje, kendi geliştirdiğim kapsamlı e-ticaret sistemimin (Backend, Admin Paneli ve Web) **Flutter tabanlı mobil uygulamasıdır.** 
 
-## Getting Started
+Bu uygulamayı geliştirirken adım adım ilerledim ve yaptığım her bir yeniliği GitHub üzerinde farklı branch'lere (dallara) bölerek anlattım. Projenin gelişim sürecini aşağıdaki branch'lerden inceleyebilirsiniz:
 
-This project is a starting point for a Flutter application.
+## 🚀 Geliştirme Sürecim (Branch'ler)
 
-A few resources to get you started if this is your first Flutter project:
+### 🌿 `main` (Başlangıç)
+> *"Flutter altyapısını kurdum ve projenin temel klasör mimarisini oluşturdum."*
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+### 🌿 `feature/ui-screens` (Arayüz Tasarımları)
+> *"Ana sayfa, kategoriler ve ürün detayları gibi temel ekranların kullanıcı arayüzü (UI) tasarımlarını modern ve göze hitap eden bir yaklaşımla kodladım."*
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### 🌿 `feature/api-integration` (API ve Backend Bağlantıları)
+> *"Mobil uygulamanın backend (API) ile konuşabilmesi için servis katmanını yazdım ve sunucumdan veri çekme işlemlerini bağladım."*
+
+### 🌿 `feature/auth-and-profile` (Kullanıcı İşlemleri ve Profil)
+> *"Kullanıcı giriş/çıkış işlemlerini (Token bazlı), adres yönetimini, mağaza konumu haritasını ve profil sayfasındaki uygulamayı değerlendirme özelliklerini sisteme entegre ettim."*
+
+### 🌿 `feature/cart-and-checkout` (Sepet ve Sipariş)
+> *"Hem kayıtlı kullanıcılar hem de üye olmayan (misafir) kullanıcılar için sepet yönetimini ve sipariş oluşturma (Checkout) senaryolarını sorunsuz hale getirdim."*
+
+### 🌿 `feature/final-polishing` (Son Dokunuşlar)
+> *"Uygulamanın kalan tüm eksiklerini, bağlantılarını ve tasarım iyileştirmelerini tamamlayarak projeyi yayına hazır son haline getirdim."*
+
+---
+
+### ⚙️ Kurulum ve Çalıştırma
+Uygulamanın çalışır halini kendi makinenizde denemek isterseniz:
+1. Bu repoyu bilgisayarınıza klonlayın.
+2. Terminalde `flutter pub get` komutu ile gerekli paketleri indirin.
+3. `flutter run` komutu ile projeyi başlatın. (Backend API sunucusunun çalışır durumda olduğundan emin olun.)
+
+*Geliştirdiğim bu mobil projeyi incelediğiniz için teşekkür ederim!*
